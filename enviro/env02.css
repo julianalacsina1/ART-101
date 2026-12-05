@@ -1,0 +1,19 @@
+body {
+    background-image: url(clouds.jpg);
+    background-color: pink;
+
+}
+    
+
+.main-row {
+  display: flex;
+  gap: 5px;
+  margin-top: 2px; 
+  margin-bottom: 50px;
+
+.main-row img {
+  width: 100%;
+  height: 50px;
+  
+
+}}
