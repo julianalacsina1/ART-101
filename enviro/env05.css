@@ -1,0 +1,143 @@
+body {
+    background-image: url("nighttime.jpeg");
+    background-color: pink;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+
+    font-family: "Agave Pro", cursive;
+    color: rgb(108, 74, 74);
+    margin: 0;
+}
+
+
+
+.agrave-pro-font> {
+  font-family: "Agrave Pro", cursive;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+}
+
+
+h1 {
+    background-color: lightpink;
+    color: rgb(108, 74, 74);
+   font-family: "Agave Pro", cursive;
+    font-size: 30px;
+    text-align: center;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+h3 {
+    background-color: rgb(199, 233, 249);
+    color: rgb(108, 74, 74);
+    font-family: "Agave Pro", cursive;
+    font-size: 10;
+    text-align: center;
+    padding: 20px;
+    border: 2px solid white;
+    border-radius: 20px;
+
+}
+
+
+
+.main-row {
+    position: fixed;
+    bottom: 20px;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.main-row img {
+    width: 180px;
+    height: 180px;
+    object-fit: contain;
+}
+
+#aboutme-button {
+    background: pink;
+    color: rgb(108, 74, 74);
+    border: none;
+    padding: 15px 30px;
+    border-radius: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    font-family: "Agave Pro", cursive;
+    
+}
+
+#secondary-button {
+    background: pink;
+    color: rgb(108, 74, 74);
+    border: none;
+    padding: 15px 30px;
+    border-radius: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    font-family: "Agave Pro", cursive;
+    
+}
+
+#change-background {
+    background: rgb(244, 190, 199);
+    color: rgb(108, 74, 74);
+    border: none;
+    padding: 15px 30px;
+    border-radius: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    font-family: "Agave Pro", cursive;
+    margin-top: 20px;
+    size: auto;
+}
+
+#output {
+    background-color: rgb(199, 233, 249);
+    border: 2px solid white;
+    border-radius: 15px;
+    padding: 20px;
+    margin-top: 15px;
+    width: 400px;
+    color: rgb(108, 74, 74);
+}
+
+#rainbowdash {
+    position: fixed;
+    width: 100px;
+    height: auto;
+    left: 100px;
+    top: 200px;
+    cursor: pointer;
+    z-index: 99999;
+    pointer-events: auto;
+}
+
+
+.highlight {
+    background-color: #F9E5A5;
+    padding: 3px 6px;
+    border-radius: 5px;
+} 
+
+
+#aboutme-button:hover {
+    background-color: #DCC6F5;
+    color: #5D4778;
+    cursor: pointer;
+}
+
+
+#secondary-button:hover {
+    background-color: #DCC6F5;
+    color: #5D4778;
+    cursor: pointer;
+}
+
