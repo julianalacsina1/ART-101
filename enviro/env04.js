@@ -49,7 +49,10 @@ $("#aboutme-button").click(function() {
         count = 0;
     }
 
+    
     console.log(currentInfo);
+
+    
 
 });
 
@@ -71,5 +74,30 @@ $("#secondary-button").click(function() {
     }
 
     console.log(currentInfo);
+
+});
+
+
+$("#change-background").click(function() {
+
+    $("body").css("background-image", "url('nighttime.jpeg')");
+
+});
+
+let backgroundChanged = false;
+
+$("#change-background").click(function() {
+
+    if (backgroundChanged == false) {
+
+        $("body").css("background-image", "url(stevenuniverseclouds.jpg)");
+        backgroundChanged = true;
+
+    } else {
+
+        $("body").css("background-image", "url('nighttime.jpeg')");
+        backgroundChanged = false;
+
+    }
 
 });
